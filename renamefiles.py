@@ -1,3 +1,5 @@
+#Agregando modificaciones para un feature nuevo.
+
 import os
 import pyaudio
 import wave
